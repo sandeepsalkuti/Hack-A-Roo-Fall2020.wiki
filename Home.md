@@ -1,4 +1,4 @@
-                                                    # ** HackathonFall2020- Team HackElite**
+                                                    # HackathonFall2020- Team HackElite
 
 ### **Introduction:**
 
